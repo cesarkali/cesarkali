@@ -1,39 +1,39 @@
 {
   "repos": 47,
   "meses": 9,
-  "contrib": 1515,
-  "dias": 173,
-  "privadas": 1160,
+  "contrib": 1527,
+  "dias": 174,
+  "privadas": 1171,
   "windhawk": {
-    "alt-tab-flip-3d": 17414,
-    "mac-island-dock": 26823,
-    "ai-voice-typing": 187
+    "alt-tab-flip-3d": 17930,
+    "mac-island-dock": 27410,
+    "ai-voice-typing": 191
   },
   "mods": {
-    "usuarios": 44480,
-    "media": 4.803756476683938,
-    "avaliacoes": 1544,
+    "usuarios": 45587,
+    "media": 4.805800756620429,
+    "avaliacoes": 1586,
     "codigo": 175134,
     "versoes": 19,
     "prs": 19,
     "idiomas": 11,
-    "dias": 48,
+    "dias": 49,
     "n_mods": 4,
     "por_mod": [
       {
         "id": "mac-island-dock",
         "nome": "Mac Island & Dock",
-        "usuarios": 26823
+        "usuarios": 27410
       },
       {
         "id": "alt-tab-flip-3d",
         "nome": "Alt+Tab Flip 3D",
-        "usuarios": 17414
+        "usuarios": 17930
       },
       {
         "id": "ai-voice-typing",
         "nome": "AI Voice Typing",
-        "usuarios": 187
+        "usuarios": 191
       },
       {
         "id": "windows-terminal-start-minimized",
